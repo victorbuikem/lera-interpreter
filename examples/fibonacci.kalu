@@ -1,0 +1,50 @@
+// fibonacci.lera — Recursive Fibonacci
+
+fn fibonacci(n: int) -> int {
+    if n <= 1 {
+        return n;
+    }
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+// Print the first 10 Fibonacci numbers
+print("Fibonacci sequence:");
+mut i: int = 0;
+while i < 10 {
+    const result: int = fibonacci(i);
+    print(result);
+    i = i + 1;
+}
+
+// Using arrays
+const fibs: int[] = [0, 1, 1, 2, 3, 5, 8, 13, 21, 34];
+print("Array length:");
+print(len(fibs));
+print("Element at index 7:");
+print(fibs[7]);
+
+
+fn test_function_song(songName:string) -> string {
+  const song_list: string[] = [
+  "Shape of You",
+  "Perfect",
+  "Thinking Out Loud",
+  "Photograph",
+  "Castle on the Hill",
+  "Bad Habits",
+  "Shivers",
+  "Eyes Closed",
+  "Drunk"
+];
+
+for song in song_list {
+    if song == songName {
+        return song + "- Ed Sheeran";
+    }
+
+}
+    return "Not Found";
+}
+
+
+print(test_function_song("Drunk"));

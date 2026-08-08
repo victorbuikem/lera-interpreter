@@ -1,0 +1,75 @@
+// types.lera — Demonstrating Lera's strict type system
+
+// Type checking on declarations
+const x: int = 42;
+const name: string = "Lera";
+const pi: float = 3.14;
+const flag: bool = true;
+
+// Type inspection
+print(type_of(x));
+print(type_of(name));
+print(type_of(pi));
+print(type_of(flag));
+print(type_of(null));
+
+// Type conversions (no implicit coercion!)
+const num_str: string = "123";
+const parsed: int = to_int(num_str);
+print(parsed);
+
+const as_float: float = to_float(42);
+print(as_float);
+
+const as_string: string = to_string(42);
+print(as_string);
+
+// Float arithmetic requires both operands to be float
+const a: float = 1.5;
+const b: float = 2.5;
+const sum: float = a + b;
+print(sum);
+
+// Function type checking
+fn double(n: int) -> int {
+    return n * 2;
+}
+
+fn apply(f: fn(int) -> int, val: int) -> int {
+    return f(val);
+}
+
+const result: int = apply(double, 21);
+print(result);
+
+// Arrays are homogeneous
+const numbers: int[] = [10, 20, 30, 40, 50];
+print(len(numbers));
+
+// Push returns a new array
+const extended: int[] = push(numbers, 60);
+print(len(extended));
+print(extended[5]);
+
+// For loop with range
+mut total: int = 0;
+for i in 0..5 {
+    total = total + numbers[i];
+}
+print("Sum:");
+print(total);
+
+// Closures
+fn make_counter() -> fn() -> int {
+    mut count: int = 0;
+    fn increment() -> int {
+        count = count + 1;
+        return count;
+    }
+    return increment;
+}
+
+const counter: fn() -> int = make_counter();
+print(counter());
+print(counter());
+print(counter());

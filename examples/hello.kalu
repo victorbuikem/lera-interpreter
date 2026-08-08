@@ -1,0 +1,29 @@
+// hello.lera — Your first Lera program
+
+const greeting: string = "Hello, Lera!";
+print(greeting);
+
+// Variables and types
+const age: int = 25;
+const pi: float = 3.14159;
+const active: bool = true;
+
+print("Age:");
+print(age);
+print("Pi:");
+print(pi);
+print("Active:");
+print(active);
+
+// String concatenation
+const first: string = "Hello";
+const second: string = "World";
+const message: string = first + ", " + second + "!";
+print(message);
+
+// Mutable variables
+mut counter: int = 0;
+counter = counter + 1;
+counter = counter + 1;
+print("Counter:");
+print(counter);
