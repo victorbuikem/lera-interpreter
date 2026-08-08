@@ -1,0 +1,94 @@
+.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc
+  h_d51bed11443bf8 1-111
+.gitignore
+  h_d51bed11443bf8 1-34
+.vscode/launch.json
+  h_d51bed11443bf8 1-15
+.vscode/tasks.json
+  h_d51bed11443bf8 1-15
+README.md
+  h_d51bed11443bf8 1-65
+bun.lock
+  h_d51bed11443bf8 1-26
+examples/fibonacci.kalu
+  h_d51bed11443bf8 1-50
+examples/hello.kalu
+  h_d51bed11443bf8 1-29
+examples/types.kalu
+  h_d51bed11443bf8 1-75
+extensions/vscode/.vscode/launch.json
+  h_d51bed11443bf8 1-13
+extensions/vscode/.vscode/tasks.json
+  h_d51bed11443bf8 1-15
+extensions/vscode/.vscodeignore
+  h_d51bed11443bf8 1-6
+extensions/vscode/bun.lock
+  h_d51bed11443bf8 1-134
+extensions/vscode/language-configuration.json
+  h_d51bed11443bf8 1-33
+extensions/vscode/package.json
+  h_d51bed11443bf8 1-57
+extensions/vscode/src/extension.ts
+  h_d51bed11443bf8 1-48
+extensions/vscode/src/server.ts
+  h_d51bed11443bf8 1-72
+extensions/vscode/syntaxes/kalu.tmLanguage.json
+  h_d51bed11443bf8 1-148
+extensions/vscode/tsconfig.json
+  h_d51bed11443bf8 1-19
+index.ts
+  h_d51bed11443bf8 1-19
+package.json
+  h_d51bed11443bf8 1-12
+src/ast/expressions.ts
+  h_d51bed11443bf8 1-245
+src/ast/node.ts
+  h_d51bed11443bf8 1-12
+src/ast/statements.ts
+  h_d51bed11443bf8 1-171
+src/ast/types.ts
+  h_d51bed11443bf8 1-44
+src/errors/errors.ts
+  h_d51bed11443bf8 1-42
+src/lexer/keywords.ts
+  h_d51bed11443bf8 1-29
+src/lexer/lexer.test.ts
+  h_d51bed11443bf8 1-232
+src/lexer/lexer.ts
+  h_d51bed11443bf8 1-279
+src/lexer/token.ts
+  h_d51bed11443bf8 1-86
+src/parser/parser.test.ts
+  h_d51bed11443bf8 1-345
+src/parser/parser.ts
+  h_d51bed11443bf8 1-674
+src/parser/precedence.ts
+  h_d51bed11443bf8 1-33
+src/repl/repl.ts
+  h_d51bed11443bf8 1-77
+src/runner/runner.ts
+  h_d51bed11443bf8 1-48
+src/runtime/builtins.ts
+  h_d51bed11443bf8 1-166
+src/runtime/environment.ts
+  h_d51bed11443bf8 1-45
+src/runtime/interpreter.test.ts
+  h_d51bed11443bf8 1-368
+src/runtime/interpreter.ts
+  h_d51bed11443bf8 1-711
+src/runtime/values.ts
+  h_d51bed11443bf8 1-125
+tsconfig.json
+  h_d51bed11443bf8 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "893139e1a7cb528edb94ae31c2346e4490e4eb56",
+  "prompts": {},
+  "humans": {
+    "h_d51bed11443bf8": {
+      "author": "Kalu Victor <victorbuikemdev@gmail.com>"
+    }
+  }
+}
